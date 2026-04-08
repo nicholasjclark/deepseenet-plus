@@ -15,7 +15,7 @@ cd deepseenet-plus
 pip install -r requirements.txt
 
 ## Models
-Please download the models from [here](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/deeplensnet/models.zip).
+Please download the models from [here](https://ftp.ncbi.nlm.nih.gov/pub/lu/deepseenetplus/).
 
 ## Inference
 Inference can be performed with the following command. Replace options with the correct paths. 
